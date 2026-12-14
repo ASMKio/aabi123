@@ -42,17 +42,14 @@ I build modern web applications, mobile apps, and AI-powered digital products. I
 
 ## 🚀 Featured Projects
 
-### 📌 WorkSpace
-A productivity platform for organizing tasks, projects, notes, and daily activities.
+💪 Gym Website
+A modern and responsive gym website featuring fitness programs, membership information, and an engaging user experience.
 
-### ⏱️ Time Tracker
-A mobile productivity application for tracking time, managing goals, and organizing work sessions.
+### 🍽️ Restaurant Website
+A professional restaurant website showcasing menus, services, restaurant information, and contact details.
 
-### 🚗 Ride Sharing Platform
-A mobility platform concept covering ride booking, drivers, rentals, and transportation services.
-
-### 🤖 AI Business OS
-An AI-powered business automation concept for lead discovery, business analysis, and workflow automation.
+### 🌐 Portfolio Website
+A personal portfolio website highlighting my skills, projects, and experience as a developer.
 
 ---
 
